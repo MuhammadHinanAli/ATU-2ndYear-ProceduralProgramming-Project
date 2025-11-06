@@ -1,0 +1,7 @@
+﻿  Source.c
+C:\Users\hinan\OneDrive - Atlantic TU\YEAR 2\SEMESTER 3\Procedural Programming\PROJECT\Project1\Project1\Source.c(124,21): warning C4244: 'function': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\hinan\OneDrive - Atlantic TU\YEAR 2\SEMESTER 3\Procedural Programming\PROJECT\Project1\Project1\Source.c(216,5): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\hinan\OneDrive - Atlantic TU\YEAR 2\SEMESTER 3\Procedural Programming\PROJECT\Project1\Project1\Source.c(237,5): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\hinan\OneDrive - Atlantic TU\YEAR 2\SEMESTER 3\Procedural Programming\PROJECT\Project1\Project1\Source.c(380,13): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\hinan\OneDrive - Atlantic TU\YEAR 2\SEMESTER 3\Procedural Programming\PROJECT\Project1\Project1\Source.c(382,13): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  Project1.vcxproj -> C:\Users\hinan\OneDrive - Atlantic TU\YEAR 2\SEMESTER 3\Procedural Programming\PROJECT\Project1\Debug\Project1.exe
